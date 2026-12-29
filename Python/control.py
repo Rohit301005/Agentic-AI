@@ -51,5 +51,14 @@
 # loops
 
 # for
-for number in range(3):
-    print("Attempt", number + 1, number + 2, number + 3)
+# for number in range(3):
+#     print("Attempt", number + 1, number + 2, number + 3)
+
+count = 0
+for i in range(1,10):
+    if i % 2 == 0:
+        count += 1
+        print(i)
+print(f'we have {count} even numbers')
+
+    
